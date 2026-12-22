@@ -15,7 +15,8 @@ assets/style.css        feuille de style unique (commune aux trois langues)
 assets/lockup-dark.svg  logo complet (marque + nom), version crème : en-tête sur ordinateur
 assets/logo-mark-dark.svg   marque seule, version crème : en-tête sur téléphone, pied de page, carte
 assets/logo.svg         marque bleue #1B3A6B : favicon (SVG)
-assets/logo-512.png     favicon PNG, pour les navigateurs qui n'affichent pas le SVG
+assets/favicon-32.png   favicon 32 px, pour les navigateurs qui n'affichent pas le SVG
+assets/logo-512.png     favicon PNG 512 px (écran d'accueil, partage)
 assets/logo-180.png     icône d'écran d'accueil iOS
 assets/lockup-v1.svg    variante 1 du logo, non utilisée (conservée au cas où le laboratoire la préfère)
 assets/fonts/cairo-*.woff2   police Cairo, hébergée localement (SIL Open Font License)
