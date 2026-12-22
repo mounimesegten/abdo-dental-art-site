@@ -27,8 +27,10 @@ apercu-fr-mobile.png    aperçu téléphone (français)
 apercu-ar-mobile.png    aperçu téléphone (arabe)
 ```
 
-Le site n'affiche **aucun prix** : c'est un choix du laboratoire. La liste des tarifs reste un
-document séparé (PDF), à envoyer au praticien qui la demande.
+Le site n'affiche **aucun prix** : c'est un choix du laboratoire. Les tarifs sont envoyés au
+praticien qui les demande. Les prix sont tout de même présents dans les sources (`content_*.py`,
+champ `price` de chaque ligne) : passer `SHOW_PRICES` à `True` dans `build.py` les affiche dans
+la section Services, sans autre modification.
 
 ## Adresses et changement de langue
 
@@ -74,10 +76,10 @@ Chaque page contient tout son texte, en clair, dans son `index.html`. Les endroi
 | --- | --- |
 | Nom, adresse, téléphone, email | carte « fiche laboratoire », section `contact`, pied de page |
 | Numéro WhatsApp | `https://wa.me/212661398222` (liens) et `+212 661 398 222` (texte affiché) |
-| Services | section `id="services"` |
-| Photos de réalisations | section `id="portfolio"` (emplacement vide à remplacer) |
+| Prothèse amovible (liste du tarif) | section `id="services"` |
+| Gouttières d'alignement | section `id="aligners"` |
 | Logo | `assets/lockup-dark.svg` (en-tête, ordinateur), `assets/logo-mark-dark.svg` (téléphone, pied de page), `assets/logo.svg` (favicon) |
-| Textes de présentation | sections `id="digital"` et `id="lab"` |
+| Textes de présentation | sections `id="lab"` et `id="trial"` |
 
 Les trois langues doivent rester cohérentes : si un texte change en français, il faut le
 changer aussi dans `ar/index.html` et `en/index.html`.
@@ -92,8 +94,8 @@ python3 build.py
 
 ## À compléter plus tard
 
-- **Photos de réalisations** : remplacer le bloc de la section « Réalisations / الأعمال / Work »
-  par des photos de pièces terminées, de l'atelier et de la conception à l'écran
+- **Photos de réalisations** : aucune photo n'est affichée pour l'instant. Quand le laboratoire
+  en fournira (pièces terminées, atelier), une section pourra être ajoutée
   (JPG ou PNG, largeur 1200 px, poids < 300 Ko par image), sans patient identifiable.
 - **Horaires** : non indiqués pour le moment.
 - **Nom de domaine** : le site fonctionne tel quel avec n'importe quel domaine.
