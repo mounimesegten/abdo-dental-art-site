@@ -95,13 +95,24 @@ python3 build.py
 
 ## À compléter plus tard
 
-- **Photos de réalisations** : des photos sont en place pour TCS, prothèse fixe et prothèse
-  résine. Les sections ODF, stellite métallique et gouttières d'alignement ont un emplacement
+- **Photos de réalisations** : des photos sont en place pour TCS, prothèse fixe, prothèse
+  résine et stellite métallique. Les sections ODF et gouttières d'alignement ont un emplacement
   réservé, à remplir avec des photos au format 3:2 (1500 × 1000 px), JPG, 300 Ko maximum,
   sans patient identifiable ni filigrane d'un autre laboratoire.
 - **Horaires** : non indiqués pour le moment.
 - **Nom de domaine** : le site fonctionne tel quel avec n'importe quel domaine.
 - **Page tarifs** : retirée à la demande du laboratoire ; elle peut être rajoutée plus tard.
+
+## Contenu des sections de service
+
+Chaque section de service n'affiche que le titre de la catégorie, les photos et le bouton
+« Demander un devis ». La phrase de présentation, le titre « Spécifications » et la liste des
+prestations ne sont plus affichés : ce sont les détails que le laboratoire donne à la personne
+qui demande un prix, et ils partent dans le devis.
+
+Ces textes sont conservés dans `build/content_fr.py`, `content_en.py` et `content_ar.py` (clés
+`intro`, `items`, `note`). Pour les réafficher, passer `SHOW_SERVICE_DETAILS = True` dans
+`build.py` puis relancer `python3 build.py`. Rien n'a été supprimé.
 
 ## Points de conformité
 
