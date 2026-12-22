@@ -660,3 +660,38 @@ h1:lang(ar), h2:lang(ar), h3:lang(ar){
 @media (min-width:620px){
   .svc-list--wide{grid-template-columns:repeat(2,1fr);gap:.65rem 2.4rem}
 }
+
+/* ---------- Bloc produit : visuel + spécifications ---------- */
+.prod{display:grid;gap:2rem;align-items:center}
+@media (min-width:900px){
+  .prod{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(2rem,4vw,3.6rem)}
+  .prod--flip .prod-media{order:2}
+}
+.prod-media{margin:0}
+.prod-media img{
+  display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;
+  border-radius:var(--radius);border:1px solid var(--line);
+}
+.media-plate{
+  aspect-ratio:3/2;border:1px solid var(--line);border-radius:var(--radius);
+  background:linear-gradient(158deg,#fff 0%,var(--paper) 52%,#f2ebdf 100%);
+  display:grid;place-items:center;align-content:center;gap:.9rem;
+  padding:1.6rem;position:relative;overflow:hidden;
+}
+.media-plate::after{
+  content:"";position:absolute;inset:13px;border:1px solid rgba(176,131,71,.26);
+  border-radius:calc(var(--radius) - 6px);pointer-events:none;
+}
+.media-plate svg{width:58px;height:58px;color:var(--gold);opacity:.92}
+.media-title{
+  font-family:var(--serif);font-size:1rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--ink-2);text-align:center;line-height:1.4;
+}
+[dir="rtl"] .media-title{letter-spacing:0;text-transform:none;font-family:var(--arabic)}
+.prod-body h2{margin:0 0 .7rem}
+.prod-specs-title{
+  font-family:var(--sans);font-size:.73rem;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--muted);font-weight:600;margin:1.7rem 0 0;
+}
+[dir="rtl"] .prod-specs-title{letter-spacing:0}
+.prod-cta{margin-top:1.7rem}
