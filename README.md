@@ -84,6 +84,7 @@ Chaque page contient tout son texte, en clair, dans son `index.html`. Les endroi
 Les trois langues doivent rester cohérentes : si un texte change en français, il faut le
 changer aussi dans `ar/index.html` et `en/index.html`.
 
+
 Les sources du site (textes des trois langues dans `content_fr.py`, `content_en.py`,
 `content_ar.py`, et le gabarit `build.py`) sont conservées hors du dossier du site ; elles
 permettent de régénérer les trois pages d'un coup :
@@ -94,9 +95,10 @@ python3 build.py
 
 ## À compléter plus tard
 
-- **Photos de réalisations** : aucune photo n'est affichée pour l'instant. Quand le laboratoire
-  en fournira (pièces terminées, atelier), une section pourra être ajoutée
-  (JPG ou PNG, largeur 1200 px, poids < 300 Ko par image), sans patient identifiable.
+- **Photos de réalisations** : des photos sont en place pour TCS, prothèse fixe et prothèse
+  résine. Les sections ODF, stellite métallique et gouttières d'alignement ont un emplacement
+  réservé, à remplir avec des photos au format 3:2 (1500 × 1000 px), JPG, 300 Ko maximum,
+  sans patient identifiable ni filigrane d'un autre laboratoire.
 - **Horaires** : non indiqués pour le moment.
 - **Nom de domaine** : le site fonctionne tel quel avec n'importe quel domaine.
 - **Page tarifs** : retirée à la demande du laboratoire ; elle peut être rajoutée plus tard.
