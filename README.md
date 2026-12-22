@@ -95,10 +95,10 @@ python3 build.py
 
 ## À compléter plus tard
 
-- **Photos de réalisations** : des photos sont en place pour TCS, prothèse fixe, prothèse
-  résine et stellite métallique. Les sections ODF et gouttières d'alignement ont un emplacement
-  réservé, à remplir avec des photos au format 3:2 (1500 × 1000 px), JPG, 300 Ko maximum,
-  sans patient identifiable ni filigrane d'un autre laboratoire.
+- **Photos de réalisations** : des photos sont en place pour TCS, ODF, prothèse fixe, prothèse
+  résine et stellite métallique. La section gouttières d'alignement a un emplacement réservé,
+  à remplir avec des photos au format 3:2 (1500 × 1000 px), JPG, 300 Ko maximum, sans patient
+  identifiable ni filigrane d'un autre laboratoire.
 - **Horaires** : non indiqués pour le moment.
 - **Nom de domaine** : le site fonctionne tel quel avec n'importe quel domaine.
 - **Page tarifs** : retirée à la demande du laboratoire ; elle peut être rajoutée plus tard.
