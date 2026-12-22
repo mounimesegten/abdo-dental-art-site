@@ -350,6 +350,33 @@ p:last-child{margin-bottom:0}
 .card:hover{border-color:#d3c8b6;transform:translateY(-2px);box-shadow:var(--shadow)}
 .card p{font-size:.93rem;color:var(--ink-2);margin:0}
 
+/* ---------- Liste des services (tarif du laboratoire) ---------- */
+
+.svc-card h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem}
+.svc-sub{
+  font-family:var(--sans);font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--muted);font-weight:600;
+}
+.svc-list{list-style:none;margin:.95rem 0 0;padding:0;display:grid;gap:.55rem}
+.svc-list li{
+  display:flex;align-items:baseline;justify-content:space-between;gap:1rem;
+  font-size:.92rem;color:var(--ink-2);line-height:1.4;
+}
+.svc-name{flex:1 1 auto}
+.svc-note{color:var(--muted);font-size:.82rem;white-space:nowrap}
+.svc-price{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.svc-line{margin:.95rem 0 0;font-size:.92rem;color:var(--ink-2);line-height:1.5}
+.svc-foot{margin:1.6rem 0 0;font-size:.88rem;color:var(--muted)}
+
+.aligners-foot{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:1rem;margin-top:1.6rem;
+}
+.aligners-foot .note{margin:0}
+
+[dir="rtl"] .svc-list li{direction:rtl}
+
+
 .card-icon{
   width:42px;height:42px;border-radius:12px;
   background:var(--teal-lt);color:var(--teal-dk);
