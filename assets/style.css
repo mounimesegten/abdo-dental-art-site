@@ -700,7 +700,7 @@ h1:lang(ar), h2:lang(ar), h3:lang(ar){
 .prod-gallery{
   display:grid;gap:.7rem;grid-template-columns:repeat(2,1fr);margin-top:2.2rem;
 }
-@media (min-width:620px){.prod-gallery{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:620px){.prod-gallery{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
 .prod-gallery img{
   display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;
   border-radius:12px;border:1px solid var(--line);
