@@ -12,7 +12,12 @@ index.html              version française (langue par défaut)
 ar/index.html           version arabe (dir="rtl", police Cairo)
 en/index.html           version anglaise
 assets/style.css        feuille de style unique (commune aux trois langues)
-assets/favicon.svg      icône du site
+assets/lockup-dark.svg  logo complet (marque + nom), version crème : en-tête sur ordinateur
+assets/logo-mark-dark.svg   marque seule, version crème : en-tête sur téléphone, pied de page, carte
+assets/logo.svg         marque bleue #1B3A6B : favicon (SVG)
+assets/logo-512.png     favicon PNG, pour les navigateurs qui n'affichent pas le SVG
+assets/logo-180.png     icône d'écran d'accueil iOS
+assets/lockup-v1.svg    variante 1 du logo, non utilisée (conservée au cas où le laboratoire la préfère)
 assets/fonts/cairo-*.woff2   police Cairo, hébergée localement (SIL Open Font License)
 apercu-fr-desktop.png   aperçu pleine page, français
 apercu-ar-desktop.png   aperçu pleine page, arabe
@@ -70,6 +75,7 @@ Chaque page contient tout son texte, en clair, dans son `index.html`. Les endroi
 | Numéro WhatsApp | `https://wa.me/212661398222` (liens) et `+212 661 398 222` (texte affiché) |
 | Services | section `id="services"` |
 | Photos de réalisations | section `id="portfolio"` (emplacement vide à remplacer) |
+| Logo | `assets/lockup-dark.svg` (en-tête, ordinateur), `assets/logo-mark-dark.svg` (téléphone, pied de page), `assets/logo.svg` (favicon) |
 | Textes de présentation | sections `id="digital"` et `id="lab"` |
 
 Les trois langues doivent rester cohérentes : si un texte change en français, il faut le
@@ -104,6 +110,8 @@ python3 build.py
 ## Vérifié
 
 - Rendu contrôlé dans Chrome : ordinateur 1440 px et téléphone 390 px, pour les trois langues.
+- En-tête bleu marine (#1B3A6B) avec le logo crème : le logo complet sur ordinateur, la marque
+  seule avec le nom en texte sur téléphone. Favicon vérifié en SVG et en PNG.
 - Page arabe en `dir="rtl"` : la mise en page est bien inversée, la police Cairo s'applique au
   texte arabe, et les numéros restent lisibles de gauche à droite.
 - Tous les liens sont internes (`#ancre`), `tel:`, `mailto:`, `wa.me`, ou une recherche
