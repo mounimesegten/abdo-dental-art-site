@@ -706,4 +706,6 @@ h1:lang(ar), h2:lang(ar), h3:lang(ar){
   border-radius:12px;border:1px solid var(--line);
 }
 .prod-gallery img:only-child{max-width:300px}
+.prod-gallery--duo{grid-template-columns:repeat(2,1fr)}
+.prod--solo{grid-template-columns:1fr}
 .prod-caption{margin:1rem 0 0;font-size:.82rem;color:var(--muted)}
