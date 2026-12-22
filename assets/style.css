@@ -152,9 +152,9 @@ p:last-child{margin-bottom:0}
 
 .site-header{
   position:sticky;top:0;z-index:50;
-  background:rgba(251,249,245,.92);
+  background:rgba(27,58,107,.97);
   backdrop-filter:saturate(140%) blur(10px);
-  border-bottom:1px solid var(--line-soft);
+  border-bottom:1px solid rgba(246,241,231,.16);
 }
 
 .header-inner{
@@ -166,6 +166,20 @@ p:last-child{margin-bottom:0}
 .brand:hover{text-decoration:none}
 
 .mark{flex:none;width:42px;height:42px}
+
+/* Logo du laboratoire : lockup complet sur grand écran,
+   marque seule + nom en texte quand la place manque. */
+.brand-lockup{display:block;height:44px;width:auto;flex:none}
+.brand-mark{display:none;height:36px;width:auto;flex:none}
+.brand-text{display:none}
+.site-header .brand{color:#F6F1E7}
+.site-header .brand-sub{color:rgba(246,241,231,.72)}
+
+@media (max-width:619px){
+  .brand-lockup{display:none}
+  .brand-mark{display:block}
+  .brand-text{display:block}
+}
 
 .brand-name{
   font-family:var(--serif);font-size:1.12rem;font-weight:600;
@@ -180,9 +194,11 @@ p:last-child{margin-bottom:0}
 }
 
 .nav{display:none;gap:1.6rem;align-items:center}
-.nav a{color:var(--ink-2);font-size:.93rem;font-weight:500}
-.nav a:hover{color:var(--teal);text-decoration:none}
+.nav a{color:rgba(246,241,231,.88);font-size:.93rem;font-weight:500}
+.nav a:hover{color:#fff;text-decoration:none}
 
+.site-header .header-cta{background:#F6F1E7;color:#1B3A6B;border-color:#F6F1E7}
+.site-header .header-cta:hover{background:#fff;border-color:#fff;color:#1B3A6B}
 .header-cta{display:none}
 @media (min-width:620px){
   .header-cta{display:inline-flex;padding:.72rem 1.15rem}
@@ -196,19 +212,19 @@ p:last-child{margin-bottom:0}
 .menu summary{
   list-style:none;cursor:pointer;
   width:44px;height:44px;border-radius:12px;
-  border:1px solid var(--line);background:#fff;
+  border:1px solid rgba(246,241,231,.28);background:rgba(246,241,231,.10);
   display:flex;align-items:center;justify-content:center;
   transition:border-color .15s ease,background .15s ease;
 }
 .menu summary::-webkit-details-marker{display:none}
 .menu summary::marker{content:""}
-.menu summary:hover{border-color:#d3c8b6}
+.menu summary:hover{border-color:rgba(246,241,231,.55)}
 .menu summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 
 .burger{display:block;width:20px;height:14px;position:relative}
 .burger span{
   position:absolute;left:0;right:0;height:2px;border-radius:2px;
-  background:var(--ink);transition:transform .18s ease,opacity .18s ease;
+  background:#F6F1E7;transition:transform .18s ease,opacity .18s ease;
 }
 .burger span:nth-child(1){top:0}
 .burger span:nth-child(2){top:6px}
@@ -509,16 +525,17 @@ h1:lang(ar), h2:lang(ar), h3:lang(ar){
 
 .lang-switch{
   display:none;align-items:center;gap:.15rem;
-  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.18rem;
+  border:1px solid rgba(246,241,231,.28);background:rgba(246,241,231,.10);
+  border-radius:999px;padding:.18rem;
 }
 .lang-switch a,.lang-switch span{
   display:inline-flex;align-items:center;justify-content:center;
   min-width:2.4rem;padding:.34rem .5rem;border-radius:999px;
   font-size:.74rem;font-weight:700;letter-spacing:.06em;
-  color:var(--ink-2);text-decoration:none;line-height:1;
+  color:rgba(246,241,231,.84);text-decoration:none;line-height:1;
 }
-.lang-switch a:hover{background:var(--paper);color:var(--teal);text-decoration:none}
-.lang-switch [aria-current="true"]{background:var(--teal);color:#fff}
+.lang-switch a:hover{background:rgba(246,241,231,.16);color:#fff;text-decoration:none}
+.lang-switch [aria-current="true"]{background:#F6F1E7;color:#1B3A6B}
 
 .menu-panel .lang-switch{
   display:flex;width:100%;justify-content:space-between;
