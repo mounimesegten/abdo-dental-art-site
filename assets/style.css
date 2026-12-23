@@ -718,10 +718,3 @@ h1:lang(ar), h2:lang(ar), h3:lang(ar){
 .map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 .map-link{margin:.9rem 0 0;font-size:.9rem}
 @media (max-width:640px){.map-frame{aspect-ratio:4/3}}
-
-/* --- avis clients (masques tant qu'il n'y a pas d'avis) ------------- */
-.reviews-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:1.5rem}
-.review-card{margin:0;padding:1.2rem 1.3rem;background:#fff;border:1px solid var(--line);border-radius:14px}
-.review-card blockquote{margin:0;color:var(--ink-2);font-size:.98rem}
-.review-stars{margin:0 0 .5rem;color:var(--gold);letter-spacing:.14em;font-size:.95rem}
-.review-card figcaption{margin-top:.85rem;font-size:.85rem;color:var(--muted)}
