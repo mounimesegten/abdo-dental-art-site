@@ -757,3 +757,31 @@ h1:lang(ar), h2:lang(ar), h3:lang(ar){
   display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;
   border-radius:12px;border:1px solid var(--line);
 }
+
+/* ---------- Déroulement d'une commande ---------- */
+.steps{display:grid;gap:1rem;grid-template-columns:1fr}
+@media (min-width:620px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:980px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.15rem;box-shadow:var(--shadow-sm)}
+.step-num{display:block;font-family:var(--serif);color:var(--gold);font-size:1.05rem;margin-bottom:.3rem}
+.step h3{font-size:1.02rem;margin:0 0 .35rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* ---------- Questions fréquentes ---------- */
+.faq{display:grid;gap:.7rem;max-width:78ch}
+.faq details{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;box-shadow:var(--shadow-sm)}
+.faq summary{cursor:pointer;font-family:var(--serif);font-weight:600;font-size:1.02rem;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--sans);color:var(--teal);font-size:1.15rem;line-height:1}
+.faq details[open] summary::after{content:"\2013"}
+.faq p{margin:.65rem 0 0;font-size:.94rem;color:var(--ink-2)}
+
+/* ---------- Page service : texte ---------- */
+.svc-intro{max-width:72ch;margin:0 0 1.5rem;font-size:1.02rem;color:var(--ink-2)}
+.svc-order{margin-top:1.8rem;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.35rem;max-width:72ch;box-shadow:var(--shadow-sm)}
+.svc-order h2{font-family:var(--sans);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 .6rem}
+[dir="rtl"] .svc-order h2{letter-spacing:0}
+.svc-order ul{margin:0;padding-inline-start:1.15rem;color:var(--ink-2);font-size:.95rem}
+.svc-order li{margin:.22rem 0}
+.svc-order .note{margin:.85rem 0 0;font-size:.88rem;color:var(--muted)}
+.svc-rework{margin:1.1rem 0 0;font-size:.92rem;color:var(--muted);max-width:72ch}
